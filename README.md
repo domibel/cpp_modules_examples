@@ -16,6 +16,7 @@ You need at least CMake 4.1, the Ninja Generator and GCC 15+ or Clang 19+
 | example3_import_custom | writing your own module | 20 |
 | example4_import_vulkan | importing a third-party module with partitions | 23 |
 | example5_import_wgpu | importing a pre-built module target requiring C++20, mixed with a C++23 consumer | 23 |
+| example6_import_tbb | importing the module of a compiled library | 23 |
 
 ## Install dependencies
 
@@ -37,6 +38,9 @@ sudo apt install libvulkan-dev
 
 # example5 import wgpu
 sudo apt install libwebgpu-dawn-dev
+
+# example6 import tbb
+sudo apt install libtbb-dev
 ```
 
 ## Build
